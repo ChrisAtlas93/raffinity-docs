@@ -11,6 +11,8 @@ The words used in your admin and in these guides. You can rename **Cash Wallet**
 
 **Admin.** The staff area of your site, at your site address followed by `/admin`. Also the name of a staff role that can use almost everything in it.
 
+**Affiliate.** A partner, such as an influencer or another business, who shares their own link or promo code and earns commission on what the customers they bring pay by card.
+
 **Amplify.** A temporary boost to your Cash Wallet and Site Credit instant win prizes. You can multiply the prize or add a fixed extra amount for a set time, or until a condition is met.
 
 **Autodraw.** A competition setting called "Enable autodraw". When the competition closes, the winner is picked automatically using the provably fair draw.

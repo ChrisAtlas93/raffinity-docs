@@ -132,6 +132,7 @@ const categories: { text: string; slug: string; items?: { text: string; link: st
       { text: 'Count visits and connect ad platforms', link: '/marketing-and-tracking/connect-tracking' },
       { text: 'Build tracked links and record ad spend', link: '/marketing-and-tracking/tracked-links-and-ad-spend' },
       { text: 'Connect your email marketing tool and push notifications', link: '/marketing-and-tracking/email-and-push' },
+      { text: 'Run an affiliate programme', link: '/marketing-and-tracking/affiliates' },
     ],
   },
   {
