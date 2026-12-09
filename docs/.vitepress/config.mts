@@ -52,6 +52,7 @@ const categories: { text: string; slug: string; items?: { text: string; link: st
       { text: 'Set up sale, Early Bird and Multibuy prices', link: '/offers-and-promotions/sale-early-bird-multibuy' },
       { text: 'Boost instant wins with Amplify', link: '/offers-and-promotions/amplify' },
       { text: 'Create promo codes', link: '/offers-and-promotions/promo-codes' },
+      { text: 'Create deal links', link: '/offers-and-promotions/deal-links' },
       { text: 'Show a popup', link: '/offers-and-promotions/popups' },
     ],
   },
