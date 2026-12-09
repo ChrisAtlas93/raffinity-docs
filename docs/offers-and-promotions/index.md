@@ -14,7 +14,7 @@ Ways to encourage sales. The price offers are set on the competition itself. Pro
 
 ## Codes, deal links and popups
 
-- [Create promo codes](/offers-and-promotions/promo-codes). Percentage off, amount off, free tickets and automatic offers.
+- [Create promo codes](/offers-and-promotions/promo-codes). Percentage off, amount off, free tickets, cashback, card-only and tracking codes, and automatic offers.
 - [Create deal links](/offers-and-promotions/deal-links). A link that puts a set bundle of tickets in the basket with a reward.
 - [Show a popup](/offers-and-promotions/popups). Promote a competition, an offer or your own message.
 
