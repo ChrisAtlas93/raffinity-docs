@@ -150,6 +150,7 @@ const categories: { text: string; slug: string; items?: { text: string; link: st
     items: [
       { text: 'Open and use your reports', link: '/reports/open-and-use-reports' },
       { text: 'What each report shows', link: '/reports/what-each-report-shows' },
+      { text: 'Ask your AI assistant about your site', link: '/reports/connect-your-ai-assistant' },
     ],
   },
   {
