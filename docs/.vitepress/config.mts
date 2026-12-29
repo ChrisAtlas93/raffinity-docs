@@ -88,6 +88,7 @@ const categories: { text: string; slug: string; items?: { text: string; link: st
       { text: 'Understand the wallet and set your wallet rules', link: '/wallets-and-withdrawals/wallet-rules' },
       { text: 'Manage wallets and top-ups', link: '/wallets-and-withdrawals/manage-wallets-and-topups' },
       { text: 'Approve and pay withdrawals', link: '/wallets-and-withdrawals/withdrawals' },
+      { text: 'Send withdrawals automatically with Auto Payouts', link: '/wallets-and-withdrawals/auto-payouts' },
     ],
   },
   {

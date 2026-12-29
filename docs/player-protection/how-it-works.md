@@ -16,7 +16,7 @@ Player protection is a set of tools that help customers stay in control of how m
 
 Customers find these in their account, under **Spending Controls**.
 
-- **Spend limits.** A **Daily**, **Weekly** or **Monthly** limit in pounds, from £0 up. The day is the calendar day, the week starts on Monday and the month is the calendar month, in UK time. What counts is what the customer paid, less refunds. Orders placed by staff are not counted. Top-ups are checked against the limits too.
+- **Spend limits.** A **Daily**, **Weekly**, **Monthly** or **Yearly** limit in pounds, from £0 up. The day is the calendar day, the week starts on Monday, the month is the calendar month and the year is the calendar year, in UK time. What counts is what the customer paid, less refunds. Orders placed by staff are not counted. Top-ups are checked against the limits too.
 - **Pause Your Account.** A break of 1 day, 1 week, 1 month or until a date they choose. It ends at 23:59 UK time on the chosen date. It can be extended but never shortened. It stops buying, and marketing emails stop while it lasts. Moving Cash Wallet money into Site Credit is still allowed.
 - **Self-Exclusion.** At least 6 months: 6 months, 1 year, 5 years, or a date. It can be extended but never shortened. It stops buying, top-ups and converting cash to Site Credit, and it stops marketing for good. Withdrawals still work. When it ends, the customer must confirm before playing again, and they are emailed once.
 - **Close Your Account.** The customer types CLOSE to confirm. Only staff can reopen it. Sign-in and withdrawals still work.

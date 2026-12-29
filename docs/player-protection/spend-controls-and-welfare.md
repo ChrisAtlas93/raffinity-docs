@@ -18,7 +18,7 @@ Two admin screens help you look after players. **Spend Controls** lets you chang
 2. Click **Edit** on the customer's row. Use **Search** to find them.
 3. Change what you need:
    - **Status.** Active, Break, Self-excluded or Closed. The status shown on the list is worked out from the dates below.
-   - **Daily limit (£)**, **Weekly limit (£)** and **Monthly limit (£)**. Leave empty for no limit.
+   - **Daily limit (£)**, **Weekly limit (£)**, **Monthly limit (£)** and **Yearly limit (£)**. Leave empty for no limit.
    - **Break until**, **Self-excluded until** and **Account closed at**. Times are Europe/London.
    - **Admin note (stored in change log).** Say why.
 4. Click **Save changes**.

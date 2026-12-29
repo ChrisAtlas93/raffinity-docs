@@ -28,6 +28,15 @@ A name is only read as points when the word **Point** or **Points** is in it. A 
 
 ![The Instant Win Leaderboard section](/screenshots/leaderboard-section.png)
 
+## Add the pirate race
+
+You can show an animated scene above a competition's leaderboard.
+
+1. In the competition's leaderboard settings, set **Leaderboard scene** to **Pirate race**. Leave it on **None** for no scene.
+2. Save.
+
+Each player is a ship, and more points puts them further ahead. The race follows the leaderboard and updates when the page is refreshed. The leaderboard itself stays the same, and the race works in every template.
+
 ## Pay prizes to the top places
 
 This works with the 24 Hour Reset mode.

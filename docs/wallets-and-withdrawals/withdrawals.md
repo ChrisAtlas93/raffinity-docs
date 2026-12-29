@@ -7,6 +7,8 @@ description: Check, approve and pay customers' withdrawal requests, view bank de
 
 When a customer asks to withdraw their Cash Wallet money, you check the request, approve it, send the bank transfer yourself, and mark it as paid. This guide takes you through it. Withdrawals are for admins only.
 
+If you would rather approve a withdrawal and have it paid into the customer's bank for you, see [Send withdrawals automatically with Auto Payouts](/wallets-and-withdrawals/auto-payouts).
+
 ## Before you start
 
 - Under **Settings**, **Business Rules**, **Wallet Rules**, **Withdrawals**, check **Allow Withdrawals** is on, and set the **Minimum Amount (£)**.
@@ -17,7 +19,7 @@ When a customer asks to withdraw their Cash Wallet money, you check the request,
 
 - Only Cash Wallet money can be withdrawn.
 - The money leaves their wallet as soon as they ask, and comes back if you reject the request or they cancel it.
-- Their first withdrawal needs an ID check.
+- Before their first withdrawal they send you their ID. When they press **Withdraw**, they are asked for it first, then carry straight on to the withdrawal.
 - They enter their bank details: account name, sort code and account number. Changing saved bank details needs their account password.
 - They can cancel while the request is pending.
 - Your site shows them "Withdrawals are processed within 2-3 business days". This wording is fixed.
@@ -45,8 +47,19 @@ Click a request. The page shows the amount, the customer's current wallet balanc
 
 ## Verify the customer's ID
 
-1. Check the customer's identity in whatever way you do that.
-2. Open the row's **Actions** menu and click **ID verified**, then tick "I have verified this customer's identity" and confirm. This applies to all of that customer's future withdrawals.
+Customers upload a photo of their ID from their account. It is kept privately, and only staff can see it.
+
+1. Open **Payments**, then **ID checks**. The tabs are **To review**, **Waiting for customer**, **Verified**, **Not accepted** and **All**. **Waiting on it** shows how much money is waiting on each check.
+2. Click **Review**, then **Show the document**. Your site emails you a 6-digit code to type in.
+3. Choose one:
+   - **Approve**, then tick all four: "Name matches the account", "Date of birth matches and they are 18 or over", "The document is in date" and "The photo is clear and looks genuine".
+   - **Ask for more** to ask for another photo or a different document.
+   - **Not accepted**, with a reason the customer sees, and an optional private note.
+4. Leave **Then open the next one** ticked to work through the queue.
+
+Approving applies to all of that customer's future withdrawals. Under **Accepted documents** you choose which documents customers can use: Passport, UK driving licence and National identity card.
+
+You can still mark a customer's ID as verified from the withdrawal's **Actions** menu if you have checked it another way.
 
 ## Approve a request
 

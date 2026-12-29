@@ -21,7 +21,7 @@ A mini game gives customers a fun way to reveal their instant win results, inste
    - Scratchcard
    - Slots
    - Spin the Wheel
-   - Plinko
+   - Ball Drop
    - Darts
    - Flip the Tiles
    - Fishing

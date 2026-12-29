@@ -71,6 +71,7 @@ The other fields are optional:
 - **Cash alternative value.** The cash amount you are offering instead of the prize. It is shown to customers on the competition page. The platform does not pay it out, so you arrange it with the winner yourself.
 - **Prize cost.** What the prize costs you. It is never shown on your site. The reporting dashboard uses it to show your profit.
 - **Exclude from Site Credit.** Switch this on if customers must not pay for this competition with Site Credit.
+- **Minimum tickets per order.** The fewest tickets a customer must buy in one order. Use it on low-priced competitions, for example 10 on a 10p competition, so card fees do not outweigh the sale. Leave it blank for no minimum.
 
 ### Know the rules for Total tickets
 
@@ -82,6 +83,15 @@ The other fields are optional:
 ### Know how Max tickets per person is counted
 
 It counts the tickets a customer already holds, plus tickets in orders they have started but not yet paid for. A customer who has reached the limit cannot add more.
+
+### Know how Minimum tickets per order works
+
+- The quantity box on your site starts at the minimum and cannot go below it, on the competition page, the competition cards, the basket and Quick Mix.
+- Tickets already in the basket count, so a customer with 10 in their basket can add one more.
+- Customers can always buy fewer when that is every ticket left, or all their Max tickets per person still allows. A competition can always sell out.
+- Free tickets from promo codes, deal links and tickets you give to customers do not count towards it.
+- It cannot be higher than Max tickets per person, Max tickets per order or Total tickets.
+- Multibuy offer cards below the minimum are not shown.
 
 ### Use Performance Limits for very large competitions
 
